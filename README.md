@@ -11,6 +11,7 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 - **Document Management System (DMS) · Current work.** I test the dashboard and end-to-end document search, including global search, search scope, search types, and case-type handling. I also check how filters, sorting, and pagination behave on the results page. I document bugs with reproduction steps and expected behavior to support investigation and fix verification.
 - **e-Visitor Pass · End-to-end development and production support.** I worked with the Phase 3 eCourts team to build new features, fix bugs, and prepare the site for public launch. After deployment, I fixed critical issues that surfaced in live use, including email delivery failures.
+- **Feature shipped · Online one-day visitor pass application.** I helped ship a form that lets visitors submit their visit details before arriving at court. It shows the case or appointment fields relevant to the purpose of the visit, so visitors can focus on the information they need to provide. [Official launch notice](https://mhc.tn.gov.in/judis/clists/clists-madras/causelists/pdf/cause_03122026.pdf#page=7)
 
 ### Frontend Developer Intern · Zorvyn FinTech
 *April 2026 – October 2026*
