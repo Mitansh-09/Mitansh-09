@@ -1,6 +1,6 @@
 ![Mitansh Dev](profile-banner.jpg)
 
-I’m a **Software Developer at Madras High Court, Chennai**. I currently test document search and dashboard workflows in the court’s **Document Management System (DMS)**. I also helped launch the **e-Visitor Pass** site and resolved production email delivery issues.
+I’m a **Software Developer at Madras High Court, Chennai**. I currently test document search and dashboard workflows in the court’s **Document Management System (DMS)**. The **e-Visitor Pass** site was my first end-to-end software project, from building features before launch to fixing critical issues after it went live.
 
 [Portfolio](https://github.com/Mitansh-09/Portfolio-website) · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
 
@@ -10,7 +10,7 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 *December 2026 – Present*
 
 - **Document Management System (DMS) · Current work.** I test the dashboard and end-to-end document search, including global search, search scope, search types, and case-type handling. I also check how filters, sorting, and pagination behave on the results page. I document bugs with reproduction steps and expected behavior to support investigation and fix verification.
-- **e-Visitor Pass · Launch and production support.** I helped launch the site with the Phase 3 eCourts team and resolved production email delivery failures.
+- **e-Visitor Pass · End-to-end development and production support.** I worked with the Phase 3 eCourts team to build new features, fix bugs, and prepare the site for public launch. After deployment, I fixed critical issues that surfaced in live use, including email delivery failures.
 
 ### Frontend Developer Intern · Zorvyn FinTech
 *April 2026 – October 2026*
