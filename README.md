@@ -21,6 +21,7 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 ## Achievements
 
+- **Meta PyTorch OpenEnv Hackathon · Finalist.** Our [SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) project reached the finals. I implemented scoring rules for six Sanskrit manuscript interpretation tasks across 900 hand-annotated episodes.
 - **AI for Bharat Hackathon** · Selected for the 2026 prototype development phase.
 
 ## Featured projects
@@ -42,7 +43,7 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 ## Other work
 
-[SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. I implemented scoring rules for six tasks across 900 hand-annotated episodes. The project reached the finals of the Meta PyTorch OpenEnv Hackathon. [Live playground](https://huggingface.co/spaces/Adityahars/Sanskrit-env)
+[SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. [Live playground](https://huggingface.co/spaces/Adityahars/Sanskrit-env)
 
 [Sky Hop](https://github.com/Mitansh-09/sky-hop-game) is a browser arcade game with touch controls, timed and endless modes, and offline play.
 
