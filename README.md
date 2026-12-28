@@ -1,6 +1,6 @@
 ![Mitansh Dev](profile-banner.jpg)
 
-I’m a **Software Developer at Madras High Court, Chennai**, currently working on the court’s **Document Management System (DMS)**. I also build full-stack web apps, browser tools, and applied AI projects.
+I’m a **Software Developer at Madras High Court, Chennai**. I currently test document search and dashboard workflows in the court’s **Document Management System (DMS)**. I also helped launch the **e-Visitor Pass** site and resolved production email delivery issues.
 
 [Portfolio](https://github.com/Mitansh-09/Portfolio-website) · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
 
