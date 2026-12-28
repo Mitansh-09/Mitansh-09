@@ -52,7 +52,6 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 | Project | Live |
 | --- | --- |
 | [MedVault](https://github.com/Mitansh-09/queuewise-clinic-queue) | [Live site](https://medvault-health.vercel.app/) |
-| [ShopKart](https://github.com/Mitansh-09/shopkart-lab-project) | [Storefront sign-in](https://shopkart-lab-client.vercel.app/) |
 | [Citizen Fraud Shield](https://github.com/Mitansh-09/Citizen-Fraud-Shield) | [Live site](https://citizen-fraud-shield-three.vercel.app/) |
 | [BuilderScore AI](https://github.com/Mitansh-09/BuilderscoreAI) | [Live site](https://builderscore-ai.vercel.app/) |
 | [Wall Calendar](https://github.com/Mitansh-09/Wall-Calander) | [Live site](https://wall-calander.vercel.app/) |
