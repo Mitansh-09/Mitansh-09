@@ -19,6 +19,10 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 - Built production frontend interfaces using Next.js and Redux.
 - Reviewed code with the engineering team.
 
+## Achievements
+
+- **AI for Bharat Hackathon** · Selected for the 2026 prototype development phase.
+
 ## Featured projects
 
 | Project | What it does | Live |
@@ -71,4 +75,3 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 - **Scaler School of Technology** · BS in Computer Science and AI, expected December 2029
 - **LetsUpgrade** · Led a 10-person campus events team and helped run 15+ technical workshops as a student ambassador.
 - **OSEN Initiative** · Managed LinkedIn and Instagram outreach for events across multiple cities.
-- **AI for Bharat Hackathon** · Selected for the 2026 prototype development phase.
