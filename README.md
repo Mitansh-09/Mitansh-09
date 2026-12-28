@@ -1,26 +1,50 @@
 ![Mitansh Dev](profile-banner.jpg)
 
-I build web apps and experiment with applied AI, from browser-based tools to assistants that answer questions with cited sources.
+I’m a **Software Developer at Madras High Court, Chennai**, currently working on the court’s **Document Management System (DMS)**. I also build full-stack web apps, browser tools, and applied AI projects.
 
 [Portfolio](https://github.com/Mitansh-09/Portfolio-website) · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
+
+## Professional experience
+
+### Software Developer · Madras High Court, Chennai
+*December 2026 – Present*
+
+- **Document Management System (DMS) · Current work.** I test the dashboard and end-to-end document search, including global search, search scope, search types, and case-type handling. I also check how filters, sorting, and pagination behave on the results page. I document bugs with reproduction steps and expected behavior to support investigation and fix verification.
+- **e-Visitor Pass · Launch and production support.** I helped launch the site with the Phase 3 eCourts team and resolved production email delivery failures.
+
+### Frontend Developer Intern · Zorvyn FinTech
+*April 2026 – October 2026*
+
+- Built production frontend interfaces using Next.js and Redux.
+- Reviewed code with the engineering team.
 
 ## Featured projects
 
 | Project | What it does |
 | --- | --- |
-| [UndoWeb](https://github.com/Mitansh-09/UndoWeb) | Simulates partial booking failures and lets you work through recovery in the browser. [Try the demo](https://undoweb.mitansh-09.workers.dev/) |
+| [UndoWeb](https://github.com/Mitansh-09/UndoWeb) | Includes a browser SDK and console for recovering from partial booking failures across three simulated services. Uses request IDs to avoid duplicate bookings on retry. [Try the demo](https://undoweb.mitansh-09.workers.dev/) |
 | [ResumeIQ](https://github.com/Mitansh-09/ResumeIQ) | Compares a résumé with a job description and helps identify gaps and prepare for interviews. |
-| [QueueWise](https://github.com/Mitansh-09/queuewise) | Lets customers reserve a token and follow their place in a live queue. [Try the demo](https://queuewise-xi.vercel.app/) |
+| [QueueWise](https://github.com/Mitansh-09/queuewise) | Gives customers and staff separate real-time views of appointments and walk-ins. Uses PostgreSQL row locking to prevent duplicate token numbers. [Try the demo](https://queuewise-xi.vercel.app/) |
 | [PixelForge](https://github.com/Mitansh-09/PixelForge) | Resizes, converts, and compresses images directly in the browser. |
-| [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | Uses retrieval-augmented generation to answer questions about documents and cite the source passages. |
+| [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | A FastAPI and LangGraph project that expands queries, ranks document passages by cosine similarity, and answers with source citations. |
 | [DriveLegal](https://github.com/Mitansh-09/DriveLegal) | A research prototype for exploring and comparing traffic rules across six countries. |
 
 ## Other work
+
+[SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. I implemented scoring rules for six tasks across 900 hand-annotated episodes. The project reached the finals of the Meta PyTorch OpenEnv Hackathon.
 
 [Sky Hop](https://github.com/Mitansh-09/sky-hop-game) is a browser arcade game with touch controls, timed and endless modes, and offline play.
 
 ## Tools I use
 
-**Web** · JavaScript, TypeScript, React, Vite  
-**Applied AI** · Python, FastAPI, LangGraph  
-**App infrastructure** · Firebase, Cloudflare Workers
+**Web** · JavaScript, TypeScript, React, Next.js, Redux, Node.js  
+**Backend and data** · Python, FastAPI, SQL, PostgreSQL, Supabase, Firebase  
+**Applied AI** · LangGraph, PyTorch, OpenEnv, embeddings, and retrieval-augmented generation
+
+## Education and community
+
+- **IIT Madras** · BS in Data Science and Applications, expected July 2029
+- **Scaler School of Technology** · BS in Computer Science and AI, expected December 2029
+- **LetsUpgrade** · Led a 10-person campus events team and helped run 15+ technical workshops as a student ambassador.
+- **OSEN Initiative** · Managed LinkedIn and Instagram outreach for events across multiple cities.
+- **AI for Bharat Hackathon** · Selected for the 2026 prototype development phase.
