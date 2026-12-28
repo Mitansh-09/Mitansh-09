@@ -2,7 +2,7 @@
 
 I’m a **Software Developer at Madras High Court, Chennai**. I currently test document search and dashboard workflows in the court’s **Document Management System (DMS)**. The **e-Visitor Pass** site was my first end-to-end software project, from building features before launch to fixing critical issues after it went live.
 
-[Live portfolio](https://mitansh-09.github.io/Portfolio-website/) · · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
+[Live portfolio](https://mitansh-09.github.io/Portfolio-website/)  · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
 
 ## Professional experience
 
