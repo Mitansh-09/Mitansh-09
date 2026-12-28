@@ -29,6 +29,12 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 | [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | A FastAPI and LangGraph project that expands queries, ranks document passages by cosine similarity, and answers with source citations. |
 | [DriveLegal](https://github.com/Mitansh-09/DriveLegal) | A research prototype for exploring and comparing traffic rules across six countries. |
 
+### QueueWise case study · Online bookings and walk-ins in one queue
+
+- **Bug.** A concurrent booking test found that staff could not add a walk-in without a customer account. The walk-in function sent a null patient ID, which the database rejected. [Concurrency test](https://github.com/Mitansh-09/queuewise/blob/main/tests/token-allocation.test.mjs)
+- **Fix.** The migration allows a null patient ID for walk-ins while still requiring an account for online bookings. [Database migration](https://github.com/Mitansh-09/queuewise/blob/main/supabase/migrations/202612280001_allow_accountless_walk_ins.sql)
+- **Production verification.** An online booking received token **1** and an accountless walk-in received token **2** in the same session. Using a receptionist role, the test advanced the queue from token 1 to token 2. All test records were rolled back.
+
 ## Other work
 
 [SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. I implemented scoring rules for six tasks across 900 hand-annotated episodes. The project reached the finals of the Meta PyTorch OpenEnv Hackathon.
