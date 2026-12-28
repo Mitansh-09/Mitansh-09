@@ -15,6 +15,10 @@ I build web apps and experiment with applied AI, from browser-based tools to ass
 | [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | Uses retrieval-augmented generation to answer questions about documents and cite the source passages. |
 | [DriveLegal](https://github.com/Mitansh-09/DriveLegal) | A research prototype for exploring and comparing traffic rules across six countries. |
 
+## Other work
+
+[Sky Hop](https://github.com/Mitansh-09/sky-hop-game) is a browser arcade game with touch controls, timed and endless modes, and offline play.
+
 ## Tools I use
 
 **Web** · JavaScript, TypeScript, React, Vite  
