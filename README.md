@@ -2,7 +2,7 @@
 
 I’m a **Software Developer at Madras High Court, Chennai**. I currently test document search and dashboard workflows in the court’s **Document Management System (DMS)**. The **e-Visitor Pass** site was my first end-to-end software project, from building features before launch to fixing critical issues after it went live.
 
-[Portfolio](https://github.com/Mitansh-09/Portfolio-website) · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
+[Live portfolio](https://mitansh-09.github.io/Portfolio-website/) · [Portfolio source](https://github.com/Mitansh-09/Portfolio-website) · [LinkedIn](https://www.linkedin.com/in/mitansh-dev-b07382372/)
 
 ## Professional experience
 
@@ -21,14 +21,14 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 ## Featured projects
 
-| Project | What it does |
-| --- | --- |
-| [UndoWeb](https://github.com/Mitansh-09/UndoWeb) | Includes a browser SDK and console for recovering from partial booking failures across three simulated services. Uses request IDs to avoid duplicate bookings on retry. [Try the demo](https://undoweb.mitansh-09.workers.dev/) |
-| [ResumeIQ](https://github.com/Mitansh-09/ResumeIQ) | Compares a résumé with a job description and helps identify gaps and prepare for interviews. |
-| [QueueWise](https://github.com/Mitansh-09/queuewise) | Gives customers and staff separate real-time views of appointments and walk-ins. Uses PostgreSQL row locking to prevent duplicate token numbers. [Try the demo](https://queuewise-xi.vercel.app/) |
-| [PixelForge](https://github.com/Mitansh-09/PixelForge) | Resizes, converts, and compresses images directly in the browser. |
-| [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | A FastAPI and LangGraph project that expands queries, ranks document passages by cosine similarity, and answers with source citations. |
-| [DriveLegal](https://github.com/Mitansh-09/DriveLegal) | A research prototype for exploring and comparing traffic rules across six countries. |
+| Project | What it does | Live |
+| --- | --- | --- |
+| [UndoWeb](https://github.com/Mitansh-09/UndoWeb) | Includes a browser SDK and console for recovering from partial booking failures across three simulated services. Uses request IDs to avoid duplicate bookings on retry. | [Live demo](https://undoweb.mitansh-09.workers.dev/) |
+| [ResumeIQ](https://github.com/Mitansh-09/ResumeIQ) | Compares a résumé with a job description and helps identify gaps and prepare for interviews. | [Live app](https://getresumeiq.vercel.app/) |
+| [QueueWise](https://github.com/Mitansh-09/queuewise) | Gives customers and staff separate real-time views of appointments and walk-ins. Uses PostgreSQL row locking to prevent duplicate token numbers. | [Live app](https://queuewise-xi.vercel.app/) |
+| [PixelForge](https://github.com/Mitansh-09/PixelForge) | Resizes, converts, and compresses images directly in the browser. | [Live app](https://pixel-forge-tan.vercel.app/) |
+| [Notes Q&A API](https://github.com/Mitansh-09/Ai-Engineering-Project-1) | A FastAPI and LangGraph project that expands queries, ranks document passages by cosine similarity, and answers with source citations. | [API docs](https://ai-engineering-project-1-om4n.onrender.com/docs) |
+| [DriveLegal](https://github.com/Mitansh-09/DriveLegal) | A research prototype for exploring and comparing traffic rules across six countries. | [Live app](https://drivelegal-alpha.vercel.app/) |
 
 ### QueueWise case study · Online bookings and walk-ins in one queue
 
@@ -38,9 +38,26 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 ## Other work
 
-[SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. I implemented scoring rules for six tasks across 900 hand-annotated episodes. The project reached the finals of the Meta PyTorch OpenEnv Hackathon.
+[SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) is an OpenEnv-compatible reinforcement learning environment for Sanskrit manuscript interpretation. I implemented scoring rules for six tasks across 900 hand-annotated episodes. The project reached the finals of the Meta PyTorch OpenEnv Hackathon. [Live playground](https://huggingface.co/spaces/Adityahars/Sanskrit-env)
 
 [Sky Hop](https://github.com/Mitansh-09/sky-hop-game) is a browser arcade game with touch controls, timed and endless modes, and offline play.
+
+## More live projects
+
+| Project | Live |
+| --- | --- |
+| [MedVault](https://github.com/Mitansh-09/queuewise-clinic-queue) | [Live site](https://medvault-health.vercel.app/) |
+| [ShopKart](https://github.com/Mitansh-09/shopkart-lab-project) | [Storefront sign-in](https://shopkart-lab-client.vercel.app/) |
+| [Citizen Fraud Shield](https://github.com/Mitansh-09/Citizen-Fraud-Shield) | [Live site](https://citizen-fraud-shield-three.vercel.app/) |
+| [BuilderScore AI](https://github.com/Mitansh-09/BuilderscoreAI) | [Live site](https://builderscore-ai.vercel.app/) |
+| [Wall Calendar](https://github.com/Mitansh-09/Wall-Calander) | [Live site](https://wall-calander.vercel.app/) |
+| [Finance Dashboard](https://github.com/Mitansh-09/Finance-Dashboard) | [Live site](https://mitansh-09.github.io/Finance-Dashboard/) |
+| [GALAX-8](https://github.com/Mitansh-09/galax-8) | [Live site](https://mitansh-09.github.io/galax-8/) |
+| [Job Listing Portal](https://github.com/Mitansh-09/Job-Listing-Portal) | [Live site](https://mitansh-09.github.io/Job-Listing-Portal/) |
+| [Dicee](https://github.com/Mitansh-09/JS-Project1-Dice-Game) | [Live site](https://mitansh-09.github.io/JS-Project1-Dice-Game/) |
+| [Mini Quote Saver](https://github.com/Mitansh-09/Mini-Quotes-Saver) | [Live site](https://mitansh-09.github.io/Mini-Quotes-Saver/) |
+| [Task Planner](https://github.com/Mitansh-09/Task-Planner) | [Live site](https://mitansh-09.github.io/Task-Planner/) |
+| [Tic-Tac-Toe](https://github.com/Mitansh-09/Tic-Tac-Toe-Game) | [Live site](https://mitansh-09.github.io/Tic-Tac-Toe-Game/) |
 
 ## Tools I use
 
