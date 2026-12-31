@@ -22,7 +22,11 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 ## Achievements
 
 - **Meta PyTorch OpenEnv Hackathon · Finalist.** Our [SanskritEnv](https://github.com/Mitansh-09/Sanskrit-Env) project reached the finals. I implemented scoring rules for six Sanskrit manuscript interpretation tasks across 900 hand-annotated episodes.
-- **AI for Bharat Hackathon** · Selected for the 2026 prototype development phase.
+- **AI for Bharat Hackathon** · I built and submitted a qualified prototype using generative AI on AWS in 2026.
+
+I completed Anthropic’s **Claude Code in Action** and the **JPMorgan Chase software engineering simulation** on Forage, where I integrated Kafka, H2 and a REST API.
+
+[View hackathon records, courses and job simulations](https://mitansh.dev/#credentials)
 
 ## Featured projects
 
