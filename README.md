@@ -26,7 +26,7 @@ I’m a **Software Developer at Madras High Court, Chennai**. I currently test d
 
 I completed Anthropic’s **Claude Code in Action** and the **JPMorgan Chase software engineering simulation** on Forage, where I integrated Kafka, H2 and a REST API.
 
-[View hackathon records, courses and job simulations](https://mitansh.dev/#credentials)
+[View hackathon records, courses and job simulations](https://mitansh.dev/certifications/)
 
 ## Featured projects
 
